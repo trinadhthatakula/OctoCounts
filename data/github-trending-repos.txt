@@ -1,17 +1,12 @@
-# GitHub Trending daily snapshot generated 2026-12-04T03:06:28.008Z
-elementalsouls/Claude-BugHunter
-obra/superpowers
-HKUDS/CLI-Anything
-jingyaogong/minimind
+# GitHub Trending daily snapshot generated 2026-12-05T10:37:52.294Z
+mattpocock/skills
+bitcoin/bitcoin
+thesysdev/openui
+andrewyng/openworker
+Universidade-Livre/ciencia-da-computacao
+ravindu644/Droidspaces-OSS
+BitterSecurity/Decepticon
+Infisical/infisical
 cursor/plugins
-firecrawl/firecrawl
-nginx/nginx
-openvinotoolkit/openvino
-cathrynlavery/diagram-design
-mvanhorn/last30days-skill
-google-labs-code/stitch-skills
-mjmirza/app-store-compliance
-Tracer-Cloud/opensre
-toeverything/AFFiNE
-XiaoYouChR/Ghost-Downloader-3
-zhouxiaoka/autoclip
+ChromeDevTools/chrome-devtools-mcp
+TauricResearch/TradingAgents

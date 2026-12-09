@@ -1,21 +1,14 @@
-# GitHub Trending daily snapshot generated 2026-12-08T13:08:40.481Z
+# GitHub Trending daily snapshot generated 2026-12-09T14:44:54.745Z
 ChromeDevTools/chrome-devtools-mcp
-helm/helm
-RinDig/icm-architect
-ruvnet/ruflo
-prettier/prettier
-fluxcd/flux2
-rohitg00/ai-engineering-from-scratch
-thesysdev/openui
-elastic/elasticsearch
-nodejs/node
 magnitudedev/magnitude
 BitterSecurity/Decepticon
 unslothai/unsloth
+hindsightai/hindsight
+ruvnet/ruflo
+mksglu/context-mode
+PurpleDoubleD/locally-uncensored
+langbot-app/LangBot
+ethanplusai/sellbird
 rancher/rancher
-goharbor/harbor
-zeux/meshoptimizer
-jesdga95/basalt
-prometheus/prometheus
-grafana/loki
-jackwener/OpenCLI
+XiaomingX/ai-money-maker-handbook
+elastic/elasticsearch

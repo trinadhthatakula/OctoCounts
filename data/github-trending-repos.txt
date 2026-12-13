@@ -1,13 +1,13 @@
-# GitHub Trending daily snapshot generated 2026-12-12T16:50:45.782Z
+# GitHub Trending daily snapshot generated 2026-12-13T15:55:07.863Z
 mksglu/context-mode
-zed-industries/gpui
-langbot-app/LangBot
-BaaRai/ARTEX
-PathOfBuildingCommunity/PathOfBuilding-PoE2
-cloudflare/security-audit-skill
-koala73/worldmonitor
-CopilotKit/OpenBot
-NousResearch/hermes-agent
 DietrichGebert/ponytail
-weave-os/router
+cloudflare/security-audit-skill
 twobirdsfly/Hentai-Park
+koala73/worldmonitor
+KeygraphHQ/shannon
+AlexsJones/llmfit
+NousResearch/hermes-agent
+shiyu-coder/Kronos
+MervinPraison/PraisonAI
+antoniaci/blackbird
+abhinavxd/libredesk

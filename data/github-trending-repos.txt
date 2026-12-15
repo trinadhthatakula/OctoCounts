@@ -1,14 +1,12 @@
-# GitHub Trending daily snapshot generated 2026-12-14T17:18:09.693Z
+# GitHub Trending daily snapshot generated 2026-12-15T21:35:22.886Z
+BitterSecurity/Decepticon
 heygen-com/hyperframes
-mksglu/context-mode
-abhinavxd/libredesk
-horizon-rust/horizon
-openai/skills
-Alishahryar1/free-claude-code
-twobirdsfly/Hentai-Park
-AlexsJones/llmfit
-KeygraphHQ/shannon
 NousResearch/hermes-agent
-qbittorrent/qBittorrent
-openai/openai-cookbook
-Genymobile/scrcpy
+horizon-rust/horizon
+twobirdsfly/Hentai-Park
+obra/superpowers
+mksglu/context-mode
+shiyu-coder/Kronos
+mattpocock/skills
+danieldaeschle/rusty-teams
+openai/plugins

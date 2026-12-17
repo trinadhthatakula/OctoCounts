@@ -1,8 +1,8 @@
 {
   "source": "https://github.com/trending",
   "period": "daily",
-  "generatedAt": "2026-12-16T13:25:49.224Z",
-  "date": "2026-12-16",
+  "generatedAt": "2026-12-17T08:22:02.020Z",
+  "date": "2026-12-17",
   "repositories": [
     {
       "rank": 1,
@@ -11,8 +11,8 @@
       "fullName": "openai/plugins",
       "description": "OpenAI Plugins",
       "language": "JavaScript",
-      "starsToday": 621,
-      "totalStars": 9562,
+      "starsToday": 620,
+      "totalStars": 10524,
       "htmlUrl": "https://github.com/openai/plugins",
       "publicPath": "/github/openai/plugins"
     },
@@ -23,8 +23,8 @@
       "fullName": "danieldaeschle/rusty-teams",
       "description": "A fast, native Microsoft Teams chat client.",
       "language": "Rust",
-      "starsToday": 830,
-      "totalStars": 2287,
+      "starsToday": 825,
+      "totalStars": 2789,
       "htmlUrl": "https://github.com/danieldaeschle/rusty-teams",
       "publicPath": "/github/danieldaeschle/rusty-teams"
     },
@@ -35,8 +35,8 @@
       "fullName": "heygen-com/hyperframes",
       "description": "Open-source AI video editor: edit your own footage, or create and remake any video with Claude Code, Codex or the free Studio app. Write HTML, render MP4. By HeyGen.",
       "language": "TypeScript",
-      "starsToday": 2126,
-      "totalStars": 107887,
+      "starsToday": 2118,
+      "totalStars": 109165,
       "htmlUrl": "https://github.com/heygen-com/hyperframes",
       "publicPath": "/github/heygen-com/hyperframes"
     },
@@ -47,8 +47,8 @@
       "fullName": "shanraisshan/claude-code-best-practice",
       "description": "from vibe coding to agentic engineering - practice makes claude perfect",
       "language": "HTML",
-      "starsToday": 160,
-      "totalStars": 70762,
+      "starsToday": 753,
+      "totalStars": 71721,
       "htmlUrl": "https://github.com/shanraisshan/claude-code-best-practice",
       "publicPath": "/github/shanraisshan/claude-code-best-practice"
     },
@@ -60,7 +60,7 @@
       "description": "Skills for Real Engineers. Straight from my .agents directory.",
       "language": "Shell",
       "starsToday": 1313,
-      "totalStars": 349074,
+      "totalStars": 350060,
       "htmlUrl": "https://github.com/mattpocock/skills",
       "publicPath": "/github/mattpocock/skills"
     },
@@ -71,8 +71,8 @@
       "fullName": "BitterSecurity/Decepticon",
       "description": "Autonomous Hacking Agent for Red Team",
       "language": "Python",
-      "starsToday": 2615,
-      "totalStars": 17266,
+      "starsToday": 2614,
+      "totalStars": 18383,
       "htmlUrl": "https://github.com/BitterSecurity/Decepticon",
       "publicPath": "/github/BitterSecurity/Decepticon"
     },
@@ -83,8 +83,8 @@
       "fullName": "Zaneris/passenger",
       "description": "An open-source IDE for C# and .NET, built with Avalonia, for Windows, macOS and Linux: a Roslyn-powered editor, its own debugger with Hot Reload, a CPU and memory profiler, XAML tooling for Avalonia and WPF, and an MCP server for coding agents.",
       "language": "C#",
-      "starsToday": 521,
-      "totalStars": 1699,
+      "starsToday": 523,
+      "totalStars": 1999,
       "htmlUrl": "https://github.com/Zaneris/passenger",
       "publicPath": "/github/Zaneris/passenger"
     },
@@ -96,7 +96,7 @@
       "description": "Minecraft 26.3 rewritten in Rust.",
       "language": "Rust",
       "starsToday": 1040,
-      "totalStars": 14526,
+      "totalStars": 14994,
       "htmlUrl": "https://github.com/horizon-rust/horizon",
       "publicPath": "/github/horizon-rust/horizon"
     },
@@ -107,8 +107,8 @@
       "fullName": "jamwithai/production-agentic-rag-course",
       "description": "",
       "language": "Python",
-      "starsToday": 170,
-      "totalStars": 10712,
+      "starsToday": 173,
+      "totalStars": 11064,
       "htmlUrl": "https://github.com/jamwithai/production-agentic-rag-course",
       "publicPath": "/github/jamwithai/production-agentic-rag-course"
     },
@@ -120,7 +120,7 @@
       "description": "Community maintained hardware plugin for vLLM on Huawei Ascend",
       "language": "Python",
       "starsToday": 6,
-      "totalStars": 3303,
+      "totalStars": 3423,
       "htmlUrl": "https://github.com/vllm-project/vllm-ascend",
       "publicPath": "/github/vllm-project/vllm-ascend"
     },
@@ -132,7 +132,7 @@
       "description": "Find vulnerabilities, misconfigurations, secrets, SBOM in containers, Kubernetes, code repositories, clouds and more",
       "language": "Go",
       "starsToday": 48,
-      "totalStars": 40322,
+      "totalStars": 40613,
       "htmlUrl": "https://github.com/aquasecurity/trivy",
       "publicPath": "/github/aquasecurity/trivy"
     },
@@ -143,8 +143,8 @@
       "fullName": "gofiber/fiber",
       "description": "⚡️ Express inspired web framework written in Go",
       "language": "Go",
-      "starsToday": 27,
-      "totalStars": 40502,
+      "starsToday": 33,
+      "totalStars": 40793,
       "htmlUrl": "https://github.com/gofiber/fiber",
       "publicPath": "/github/gofiber/fiber"
     }

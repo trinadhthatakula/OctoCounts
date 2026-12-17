@@ -1,4 +1,4 @@
-# GitHub Trending daily snapshot generated 2026-12-16T13:25:49.224Z
+# GitHub Trending daily snapshot generated 2026-12-17T08:22:02.020Z
 openai/plugins
 danieldaeschle/rusty-teams
 heygen-com/hyperframes
